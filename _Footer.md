@@ -1,1 +1,1 @@
-（c） CaMa-Flood development team [D Yamazaki, X Zhou, E Dutra, ...] 2021 
+（c） CaMa-Flood development team 2021 [lead by D Yamazaki, X Zhou, E Dutra]
